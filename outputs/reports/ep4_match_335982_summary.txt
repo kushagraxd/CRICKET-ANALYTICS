@@ -1,0 +1,9 @@
+EP4 Summary Report (match_id=335982)
+==================================================
+Start: runs_rem=222, balls_rem=119, wkts_rem=10, prob=0.180
+Mid  : runs_rem=179, balls_rem=65, wkts_rem=3, prob=0.008
+End  : runs_rem=141, balls_rem=29, wkts_rem=0, prob=0.002
+
+Notes:
+- Ball-by-ball probability reacts strongly to wickets and required rate pressure.
+- Use swings.csv for top turning points.

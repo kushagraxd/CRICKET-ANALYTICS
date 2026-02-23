@@ -1,0 +1,45 @@
+{
+  "series": "NIIT Cricket Win Predictor",
+  "version": "v1",
+  "features": [
+    "runs_remaining",
+    "balls_remaining",
+    "wickets_remaining",
+    "CRR",
+    "RRR",
+    "pressure",
+    "last_12_runs",
+    "last_12_wkts"
+  ],
+  "baseline_ep3": {
+    "path": "outputs/models/baseline_logreg.json",
+    "metrics_test": {
+      "logloss": 0.5161780935690907,
+      "brier": 0.17339523644170843,
+      "accuracy": 0.7369668246445498,
+      "auc": 0.8156260803379272
+    }
+  },
+  "improved_ep5_l2": {
+    "path": "outputs/models/logreg_l2.json",
+    "metrics_test": {
+      "logloss": 0.6572512918264903,
+      "brier": 0.2322559010512996,
+      "accuracy": 0.7024937937260212,
+      "auc": 0.7652158970701155
+    },
+    "train_config": {
+      "lr": 0.05,
+      "epochs": 3000,
+      "check_every": 50,
+      "patience": 10,
+      "l2_lambda": 0.8,
+      "split": {
+        "train": 0.7,
+        "val": 0.15,
+        "test": 0.15
+      },
+      "seed": 42
+    }
+  }
+}

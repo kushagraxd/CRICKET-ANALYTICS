@@ -1,0 +1,18 @@
+EP5 Model Comparison
+==================================================
+Test set rows: 17724
+Test matches: 154
+
+Baseline (EP3)
+  logloss: 0.516178
+  brier  : 0.173395
+  acc@0.5: 0.736967
+  auc    : 0.815626
+
+Improved (EP5 L2 + Early Stop)
+  best_epoch: 50
+  best_val_logloss: 0.650816
+  logloss: 0.657251
+  brier  : 0.232256
+  acc@0.5: 0.702494
+  auc    : 0.765216
